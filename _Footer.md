@@ -1,0 +1,1 @@
+http://wawadeb.crdp.ac-caen.fr/iso/tmp/stage/divers/ldap/recherches_ldap.html
