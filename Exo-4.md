@@ -13,3 +13,6 @@ http://ldapbook.labs.libre-entreprise.org/book/html/ch03.html
 commande " lpadsearch -x uid="VotreLogin" ".
 
 http://www.commentcamarche.net/contents/631-ldap-le-modele-d-information
+
+ldapsearch -x "uid=alparisy" cn
+ldapwhoami -Q
