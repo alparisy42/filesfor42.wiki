@@ -21,3 +21,5 @@ ldapwhoami -Q
 info! Utilisation de Cut
 
 http://www.linux-france.org/article/man-fr/man1/cut-1.html
+
+Commande final: ldapwhoami -Q | cut -c 4-
