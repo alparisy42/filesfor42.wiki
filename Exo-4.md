@@ -10,4 +10,6 @@ http://wawadeb.crdp.ac-caen.fr/iso/tmp/stage/divers/ldap/recherches_ldap.html
 
 http://ldapbook.labs.libre-entreprise.org/book/html/ch03.html
 
-Peut etre ca... "dn: <distinguish name>" tout cours.
+commande " lpadsearch -x uid="VotreLogin" ".
+
+http://www.commentcamarche.net/contents/631-ldap-le-modele-d-information
