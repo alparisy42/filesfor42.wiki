@@ -1,1 +1,0 @@
-http://ldapbook.labs.libre-entreprise.org/book/html/ch03.html
