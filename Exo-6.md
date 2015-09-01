@@ -6,12 +6,13 @@ LDAP fournit un format d'échange (LDIF, Lightweight Data Interchange Format) pe
 
 La syntaxe de ce format est la suivante :
 
-[<id>]
-dn: <distinguished name>
-<attribut> : <valeur>
-<attribut> : <valeur>
+[id]
+dn: distinguished name
+attribut : valeur
+attribut : valeur
 ...
 Dans ce fichier id est facultatif, il s'agit d'un entier positif permettant d'identifier l'entrée dans la base de données.
+
 
 chaque nouvelle entrée doit être séparée de la définition de l'entrée précédente à l'aide d'un saut de ligne (ligne vide)
 Il est possible de définir un attribut sur plusieurs lignes en commençant les lignes suivantes par un espace ou un tabulation
