@@ -1,4 +1,5 @@
 http://ldapbook.labs.libre-entreprise.org/book/html/ch03.html
+
 http://wawadeb.crdp.ac-caen.fr/iso/tmp/ressources/ldap/Gestion%20de%20l'annuaire.pdf
 edit: Le format d'échange de données LDIF
 
