@@ -17,3 +17,5 @@ http://www.commentcamarche.net/contents/631-ldap-le-modele-d-information
 ldapsearch -x "uid=alparisy" cn
 
 ldapwhoami -Q
+
+info! Utilisation de Cut
