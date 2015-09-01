@@ -8,4 +8,4 @@ https://fr.wikipedia.org/wiki/LDAP_Data_Interchange_Format
 
 http://wawadeb.crdp.ac-caen.fr/iso/tmp/stage/divers/ldap/recherches_ldap.html
 
-Peut etre ca... "dn: <distinguish name>" tout cours
+Peut etre ca... "dn: <distinguish name>" tout cours.
