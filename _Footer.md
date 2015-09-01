@@ -1,1 +1,1 @@
-Ecrivez proprement le numero des exo, style " exo 1 : TITRE-EXO "
+http://www.linux-france.org/article/man-fr/man1/cut-1.html
