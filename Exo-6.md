@@ -17,3 +17,5 @@ chaque nouvelle entrée doit être séparée de la définition de l'entrée pré
 Il est possible de définir un attribut sur plusieurs lignes en commençant les lignes suivantes par un espace ou un tabulation
 Il est possible de définir plusieurs valeurs pour un attribut en répétant la chaîne nom:valeur sur des lignes séparées
 lorsque la valeur contient un caractère spécial (non imprimable, un espace ou :), l'attribut doit être suivi de :: puis de la valeur encodée en base64
+
+source: http://www.commentcamarche.net/contents/631-ldap-le-modele-d-information
