@@ -21,3 +21,8 @@ Il est possible de définir plusieurs valeurs pour un attribut en répétant la 
 lorsque la valeur contient un caractère spécial (non imprimable, un espace ou :), l'attribut doit être suivi de :: puis de la valeur encodée en base64
 
 source: http://www.commentcamarche.net/contents/631-ldap-le-modele-d-information
+
+test:
+
+
+
