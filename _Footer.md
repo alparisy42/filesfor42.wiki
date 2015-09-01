@@ -1,1 +1,1 @@
-http://www.linux-france.org/article/man-fr/man1/cut-1.html
+exo 5
