@@ -1,5 +1,5 @@
 http://ldapbook.labs.libre-entreprise.org/book/html/ch03.html
-
+http://wawadeb.crdp.ac-caen.fr/iso/tmp/ressources/ldap/Gestion%20de%20l'annuaire.pdf
 edit: Le format d'échange de données LDIF
 
 LDAP fournit un format d'échange (LDIF, Lightweight Data Interchange Format) permettant d'importer et d'exporter les données d'un annuaire avec un simple fichier texte. La majorité des serveurs LDAP supportent ce format, ce qui permet une grande interopérabilité entre eux.
