@@ -1,1 +1,1 @@
-;;
+Ecrivez proprement le numero des exo, style " exo 1 : TITRE-EXO "
